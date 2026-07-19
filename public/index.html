@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 在线组卷考试系统</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 登录/注册 -->
+  <div id="auth-view" class="view">
+    <div class="auth-card">
+      <div class="brand">
+        <div class="logo">AI</div>
+        <div>
+          <h1>AI 在线组卷考试系统</h1>
+          <p class="sub">导入知识点 · 智能组卷 · 自动批改 · 双权限</p>
+        </div>
+      </div>
+      <div class="tabs">
+        <button class="tab active" data-tab="login">登录</button>
+        <button class="tab" data-tab="register">注册</button>
+      </div>
+      <form id="login-form" class="form">
+        <input name="username" placeholder="用户名" autocomplete="username" required />
+        <input name="password" type="password" placeholder="密码" autocomplete="current-password" required />
+        <button class="btn primary" type="submit">登录</button>
+        <p class="hint">默认演示账号：teacher / 123456（老师），student / 123456（学生）</p>
+      </form>
+      <form id="register-form" class="form hidden">
+        <input name="username" placeholder="用户名" required />
+        <input name="password" type="password" placeholder="密码（≥6位）" required />
+        <input name="name" placeholder="姓名/昵称" />
+        <select name="role">
+          <option value="teacher">老师</option>
+          <option value="student">学生</option>
+        </select>
+        <button class="btn primary" type="submit">注册</button>
+      </form>
+      <p id="auth-error" class="error"></p>
+    </div>
+  </div>
+
+  <!-- 主应用 -->
+  <div id="app-view" class="view hidden">
+    <header class="topbar">
+      <div class="brand small">
+        <div class="logo small">AI</div>
+        <span>组卷考试系统</span>
+      </div>
+      <div class="user-box">
+        <span id="user-info"></span>
+        <button id="logout-btn" class="btn ghost">退出</button>
+      </div>
+    </header>
+    <nav id="side-nav" class="side-nav"></nav>
+    <main id="main" class="main"></main>
+  </div>
+
+  <!-- 弹窗 -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head"><span id="modal-title"></span><button id="modal-close" class="btn ghost small">✕</button></div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

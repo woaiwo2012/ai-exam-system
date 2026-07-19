@@ -1,0 +1,14 @@
+{
+  "name": "ai-exam-system",
+  "version": "1.0.0",
+  "description": "AI在线组卷考试系统 - 老师导入知识点，AI自动生成试卷、批改客观题、主观题给出评分参考；分学生/老师双权限",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node lib/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,104 @@
+[
+  { "id": "x-math-add", "grade": "小学", "subject": "数学", "name": "整数加减法", "desc": "万以内整数的加、减运算与进退位" },
+  { "id": "x-math-mul", "grade": "小学", "subject": "数学", "name": "表内乘除法", "desc": "乘法口诀与表内乘除运算" },
+  { "id": "x-math-frac", "grade": "小学", "subject": "数学", "name": "分数的初步认识", "desc": "分数的意义、比较大小与简单加减" },
+  { "id": "x-math-geo", "grade": "小学", "subject": "数学", "name": "图形与几何初步", "desc": "长方形、正方形的周长与面积" },
+  { "id": "x-math-app", "grade": "小学", "subject": "数学", "name": "应用题（归一归总）", "desc": "两步计算的归一、归总实际问题" },
+
+  { "id": "c-math-eq", "grade": "初中", "subject": "数学", "name": "一元一次方程", "desc": "方程的列法与解法，列方程解应用题" },
+  { "id": "c-math-func", "grade": "初中", "subject": "数学", "name": "一次函数", "desc": "正比例函数与一次函数的图像、性质" },
+  { "id": "c-math-tri", "grade": "初中", "subject": "数学", "name": "三角形", "desc": "全等三角形判定、勾股定理" },
+  { "id": "c-math-circle", "grade": "初中", "subject": "数学", "name": "圆", "desc": "圆心角、圆周角、切线的性质" },
+  { "id": "c-math-prob", "grade": "初中", "subject": "数学", "name": "概率与统计", "desc": "树状图、列表法求概率，统计图表" },
+  { "id": "c-math-quad", "grade": "初中", "subject": "数学", "name": "一元二次方程与二次函数", "desc": "配方法、判别式、二次函数图像与最值" },
+
+  { "id": "g-math-func", "grade": "高中", "subject": "数学", "name": "函数与导数", "desc": "函数的单调性、导数与极值最值" },
+  { "id": "g-math-tri", "grade": "高中", "subject": "数学", "name": "三角函数", "desc": "正弦余弦定理、三角恒等变换" },
+  { "id": "g-math-seq", "grade": "高中", "subject": "数学", "name": "数列", "desc": "等差、等比数列的通项与前n项和" },
+  { "id": "g-math-solid", "grade": "高中", "subject": "数学", "name": "立体几何", "desc": "空间向量、线面垂直与二面角" },
+  { "id": "g-math-prob", "grade": "高中", "subject": "数学", "name": "概率统计", "desc": "分布列、期望方差、正态分布" },
+  { "id": "g-math-analytic", "grade": "高中", "subject": "数学", "name": "解析几何", "desc": "椭圆、双曲线的标准方程与性质" },
+
+  { "id": "x-chinese-pinyin", "grade": "小学", "subject": "语文", "name": "汉语拼音", "desc": "声母韵母、拼读与音调" },
+  { "id": "x-chinese-words", "grade": "小学", "subject": "语文", "name": "词语积累", "desc": "近义词反义词、成语积累" },
+  { "id": "x-chinese-poem", "grade": "小学", "subject": "语文", "name": "必背古诗", "desc": "课内必背古诗词默写与理解" },
+
+  { "id": "c-chinese-classic", "grade": "初中", "subject": "语文", "name": "文言文阅读", "desc": "常见文言实词、虚词与句子翻译" },
+  { "id": "c-chinese-modern", "grade": "初中", "subject": "语文", "name": "现代文阅读", "desc": "记叙文、说明文的理解与分析" },
+  { "id": "c-chinese-write", "grade": "初中", "subject": "语文", "name": "记叙文写作", "desc": "立意、结构与细节描写" },
+
+  { "id": "g-chinese-classic", "grade": "高中", "subject": "语文", "name": "文言文与诗歌鉴赏", "desc": "文言断句翻译、诗歌意象与情感" },
+  { "id": "g-chinese-essay", "grade": "高中", "subject": "语文", "name": "议论文写作", "desc": "论点论据、论证结构与思辨表达" },
+
+  { "id": "x-english-word", "grade": "小学", "subject": "英语", "name": "基础词汇", "desc": "日常话题核心词汇" },
+  { "id": "x-english-present", "grade": "小学", "subject": "英语", "name": "一般现在时", "desc": "主语第三人称单数变化" },
+
+  { "id": "c-english-tense", "grade": "初中", "subject": "英语", "name": "时态综合", "desc": "一般过去、将来、现在完成时的用法" },
+  { "id": "c-english-clause", "grade": "初中", "subject": "英语", "name": "从句初步", "desc": "宾语从句、状语从句的连接词" },
+  { "id": "c-english-read", "grade": "初中", "subject": "英语", "name": "阅读理解", "desc": "细节理解、推理判断" },
+
+  { "id": "g-english-nonfinite", "grade": "高中", "subject": "英语", "name": "非谓语动词", "desc": "不定式、动名词、分词的用法" },
+  { "id": "g-english-clause", "grade": "高中", "subject": "英语", "name": "名词性从句与定语从句", "desc": "that/which/who 等引导词辨析" },
+  { "id": "g-english-writing", "grade": "高中", "subject": "英语", "name": "应用文与读后续写", "desc": "书信、读后续写的结构与衔接" },
+
+  { "id": "c-physics-force", "grade": "初中", "subject": "物理", "name": "力学基础", "desc": "力的三要素、二力平衡、压强" },
+  { "id": "c-physics-elec", "grade": "初中", "subject": "物理", "name": "电学基础", "desc": "串并联、欧姆定律、电功率" },
+  { "id": "c-physics-optic", "grade": "初中", "subject": "物理", "name": "光现象", "desc": "反射、折射、透镜成像" },
+
+  { "id": "g-physics-kinematic", "grade": "高中", "subject": "物理", "name": "运动学", "desc": "匀变速直线运动公式与图像" },
+  { "id": "g-physics-newton", "grade": "高中", "subject": "物理", "name": "牛顿运动定律", "desc": "牛顿第二定律与连接体问题" },
+  { "id": "g-physics-field", "grade": "高中", "subject": "物理", "name": "电场与磁场", "desc": "电场强度、带电粒子在场中的运动" },
+
+  { "id": "c-chem-basic", "grade": "初中", "subject": "化学", "name": "物质与变化", "desc": "物理变化化学变化、空气与氧气" },
+  { "id": "c-chem-equation", "grade": "初中", "subject": "化学", "name": "化学方程式", "desc": "质量守恒定律与方程式配平" },
+
+  { "id": "g-chem-amount", "grade": "高中", "subject": "化学", "name": "物质的量", "desc": "摩尔、气体摩尔体积、浓度计算" },
+  { "id": "g-chem-redox", "grade": "高中", "subject": "化学", "name": "氧化还原反应", "desc": "氧化剂还原剂、电子守恒配平" },
+  { "id": "g-chem-period", "grade": "高中", "subject": "化学", "name": "元素周期律", "desc": "周期表结构、位构性关系" },
+
+  { "id": "c-bio-cell", "grade": "初中", "subject": "生物", "name": "细胞与生物体", "desc": "细胞结构、光合作用与呼吸作用" },
+  { "id": "c-bio-genetic", "grade": "初中", "subject": "生物", "name": "遗传与进化", "desc": "基因、显隐性、变异" },
+
+  { "id": "g-bio-metab", "grade": "高中", "subject": "生物", "name": "细胞代谢", "desc": "酶、ATP、光合作用与细胞呼吸" },
+  { "id": "g-bio-inherit", "grade": "高中", "subject": "生物", "name": "遗传规律", "desc": "分离定律、自由组合定律" },
+  { "id": "g-bio-env", "grade": "高中", "subject": "生物", "name": "内环境稳态", "desc": "内环境、神经体液调节" },
+
+  { "id": "c-history-china", "grade": "初中", "subject": "历史", "name": "中国古代史", "desc": "秦汉、隋唐、宋元明清重要制度" },
+  { "id": "c-history-world", "grade": "初中", "subject": "历史", "name": "世界近现代史", "desc": "工业革命、两次世界大战" },
+
+  { "id": "g-history-politics", "grade": "高中", "subject": "历史", "name": "政治史", "desc": "古今中外政治制度演变" },
+  { "id": "g-history-economy", "grade": "高中", "subject": "历史", "name": "经济史", "desc": "农业、手工业、商业与工业化" },
+
+  { "id": "c-geo-earth", "grade": "初中", "subject": "地理", "name": "地球与地图", "desc": "经纬网、地形图判读" },
+  { "id": "c-geo-climate", "grade": "初中", "subject": "地理", "name": "气候与世界地理", "desc": "气候类型、大洲大洋" },
+
+  { "id": "g-geo-motion", "grade": "高中", "subject": "地理", "name": "地球运动", "desc": "自转公转、区时与地方时" },
+  { "id": "g-geo-atmos", "grade": "高中", "subject": "地理", "name": "大气与地貌", "desc": "气压带风带、地表形态塑造" },
+
+  { "id": "c-politics-law", "grade": "初中", "subject": "政治", "name": "道德与法治", "desc": "宪法、权利与义务、法治生活" },
+  { "id": "g-politics-philo", "grade": "高中", "subject": "政治", "name": "哲学与文化", "desc": "唯物论、辩证法、认识论" },
+  { "id": "g-politics-econ", "grade": "高中", "subject": "政治", "name": "经济生活", "desc": "商品货币、市场经济、宏观调控" },
+
+  { "id": "x-math-unit", "grade": "小学", "subject": "数学", "name": "单位换算", "desc": "长度、质量、时间、人民币单位间的进率与换算" },
+  { "id": "x-math-stat", "grade": "小学", "subject": "数学", "name": "统计初步", "desc": "数据的分类整理、象形与条形统计图" },
+  { "id": "x-chinese-basic", "grade": "小学", "subject": "语文", "name": "基础知识", "desc": "识字写字、笔画笔顺、查字典" },
+  { "id": "x-english-grammar", "grade": "小学", "subject": "英语", "name": "基础语法", "desc": "名词单复数、代词、简单句型" },
+
+  { "id": "c-math-ineq", "grade": "初中", "subject": "数学", "name": "一元一次不等式", "desc": "不等式性质、解集表示与简单应用" },
+  { "id": "c-math-simi", "grade": "初中", "subject": "数学", "name": "相似三角形", "desc": "相似判定、相似比与性质" },
+  { "id": "c-english-voice", "grade": "初中", "subject": "英语", "name": "被动语态", "desc": "被动语态的构成与基本用法" },
+  { "id": "c-physics-energy", "grade": "初中", "subject": "物理", "name": "机械能", "desc": "动能、势能及其相互转化" },
+  { "id": "c-chem-solution", "grade": "初中", "subject": "化学", "name": "溶液", "desc": "溶解度、溶质质量分数、饱和与不饱和" },
+  { "id": "c-bio-eco", "grade": "初中", "subject": "生物", "name": "生态系统", "desc": "食物链、食物网、生态平衡" },
+  { "id": "c-history-modern", "grade": "初中", "subject": "历史", "name": "中国近现代史", "desc": "鸦片战争、辛亥革命、新中国成立" },
+  { "id": "c-geo-res", "grade": "初中", "subject": "地理", "name": "自然资源", "desc": "土地资源、水资源及其分布" },
+
+  { "id": "g-math-complex", "grade": "高中", "subject": "数学", "name": "复数", "desc": "复数概念、四则运算与几何意义" },
+  { "id": "g-math-deriv", "grade": "高中", "subject": "数学", "name": "导数应用", "desc": "单调性、极值、最值与切线" },
+  { "id": "g-english-grammar", "grade": "高中", "subject": "英语", "name": "语法综合", "desc": "时态语态、虚拟语气、特殊句式" },
+  { "id": "g-physics-energy", "grade": "高中", "subject": "物理", "name": "能量守恒", "desc": "动能定理、机械能守恒与功能关系" },
+  { "id": "g-bio-gene", "grade": "高中", "subject": "生物", "name": "基因工程", "desc": "DNA重组、限制酶、转基因技术" },
+  { "id": "g-history-culture", "grade": "高中", "subject": "历史", "name": "文化史", "desc": "思想解放、科技文艺与社会变迁" },
+  { "id": "g-geo-region", "grade": "高中", "subject": "地理", "name": "区域地理", "desc": "区域特征、产业区位与发展差异" },
+  { "id": "g-politics-politics", "grade": "高中", "subject": "政治", "name": "政治生活", "desc": "国家制度、公民权利与政府职能" }
+]
